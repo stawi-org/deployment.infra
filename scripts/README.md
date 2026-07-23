@@ -9,7 +9,7 @@ run during account onboarding.
 | Script | Purpose |
 |---|---|
 | `bootstrap-oci-oidc.sh` | Idempotently set up an OCI Identity Domain so GitHub Actions can WIF-federate into a new tenancy. Run once per OCI tenancy, usually in OCI Cloud Shell. |
-| `bootstrap-gcp-wif.sh` | **Once per GCP project:** WIF + SA + SOPS auth + accounts.yaml PR. Capacity defaults live in OpenTofu, not here. |
+| `bootstrap-gcp-wif.sh` | **Once per GCP project:** WIF + SA + image bucket + monthly budget + SOPS auth + accounts.yaml PR. Standalone: upload only this script to Cloud Shell; it auto-clones the public repo. Capacity defaults live in OpenTofu, not here. |
 | `seed-inventory.sh` | Append a new account stanza to the R2-backed inventory used by tofu's `node-state` module. |
 
 ## Workflow-invoked (don't run by hand)
